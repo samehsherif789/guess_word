@@ -1,0 +1,231 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+h1{
+    font-size: 32px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+:root {
+    --primary-color: #f44336;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eee;
+}
+
+/* HEADER */
+h1 {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+}
+
+/* MAIN LAYOUT */
+.guess-game {
+    width: 95%;
+    max-width: 1000px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* GAME AREA */
+.game-area {
+    flex: 1;
+}
+
+/* INPUTS */
+.inputs > div {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.inputs span {
+    font-size: 20px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.inputs input {
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    text-align: center;
+    font-size: 22px;
+    border: none;
+    border-bottom: 3px solid #000;
+}
+
+.disabled-inputs {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* COLORS */
+.yes-in-place {
+    background-color: #f89e13;
+    color: white;
+}
+
+.not-in-place {
+    background-color: #18ba89;
+    color: white;
+}
+
+.no {
+    background-color: #27303f;
+    color: white;
+}
+
+/* BUTTONS */
+.control {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.check {
+    background: var(--primary-color);
+}
+
+.hint {
+    background: #18ba89;
+}
+
+/* MESSAGE */
+.message {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.message span {
+    display: block;
+    font-size: 28px;
+    color: var(--primary-color);
+    margin-top: 10px;
+}
+
+/* KEY COLORS PANEL */
+.key-colors {
+    width: 250px;
+    min-width: 200px;
+}
+
+.key-color {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.key {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.key.in-place {
+    background: #f89e13;
+}
+
+.key.not-in-place {
+    background: #18ba89;
+}
+
+.key.no {
+    background: #27303f;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #27303f;
+    color: white;
+    margin-top: 50px;
+}
+
+/* ===================== */
+/* 📱 MOBILE RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+    .guess-game {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .key-colors {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .inputs input {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    h1 {
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    button {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .inputs input {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    .inputs span {
+        font-size: 16px;
+    }
+
+    .key-colors {
+        font-size: 12px;
+    }
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #27303f;
+    color: white;
+  bottom: -10%;
+  left: 0;
+    width: 100%;
+
+  
+    margin-top: 125px;
+}
